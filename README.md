@@ -38,7 +38,7 @@
 🔗 **Live:** [https://all-in-one-toolkit.vercel.app](https://all-in-one-toolkit.vercel.app)
 
 
-### 🤖 [https://sentiment-aware-customer-support-chatbot-eykiltcpzp4nuqnhvo8m5.streamlit.app/]
+### 🤖 [Sentiment-Aware Customer Chatbot](https://sentiment-aware-customer-support-chatbot-eykiltcpzp4nuqnhvo8m5.streamlit.app/)
 > Sentiment-Aware Customer Support Chatbot
 
 - **Stack:** Python · TextBlob · Streamlit
@@ -47,6 +47,9 @@
 - ✅ Designed intent recognition for customer support queries.
 - ✅ Built an interactive web interface using Streamlit.
 - ✅ Deployed the application on Streamlit Cloud.
+  
+🔗 **Live:** [https://sentiment-aware-chatbot](https://sentiment-aware-customer-support-chatbot-eykiltcpzp4nuqnhvo8m5.streamlit.app/)
+
 
 ### 🎓 [Student Grader — Full Stack Web App](https://grader-frontend-final.vercel.app/)
 > Online exam & automated grading platform built on microservices architecture
@@ -56,6 +59,8 @@
 - ✅ 40% faster data retrieval via query optimization & indexing
 - ✅ 90% unit test coverage with JUnit 5 integration tests
 - ✅ Containerized with Docker for consistent CI/CD deployment
+
+🔗 **Live:** [https://Student-Grader-vercel](https://grader-frontend-final.vercel.app/)
 
 
 
