@@ -25,7 +25,6 @@
 
 ## 🚀 Featured Projects
 
----
 
 ### 🧰 [Toolkit Pro — All-in-One Utility Web App](https://all-in-one-toolkit.vercel.app)
 > 14 developer & utility tools in a single React application, inspired by iLovePDF.
@@ -38,7 +37,6 @@
 
 🔗 **Live:** [https://all-in-one-toolkit.vercel.app](https://all-in-one-toolkit.vercel.app)
 
----
 
 ### 🤖 [https://sentiment-aware-customer-support-chatbot-eykiltcpzp4nuqnhvo8m5.streamlit.app/]
 > Sentiment-Aware Customer Support Chatbot
@@ -59,7 +57,7 @@
 - ✅ 90% unit test coverage with JUnit 5 integration tests
 - ✅ Containerized with Docker for consistent CI/CD deployment
 
----
+
 
 ### 🚌 [Multithreaded Bus Ticket Booking System](https://github.com/AjimTamboli-Web/bus-booking-system)
 > Real-time concurrent seat reservation engine using core Java
