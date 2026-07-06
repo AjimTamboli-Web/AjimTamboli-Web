@@ -27,18 +27,18 @@
 
 ---
 
-### 🧰 Toolkit Pro — All-in-One Utility Web App
+### 🧰 [Toolkit Pro — All-in-One Utility Web App](https://all-in-one-toolkit.vercel.app)
 > 14 developer & utility tools in a single React application, inspired by iLovePDF.
 
-• **Stack:** `React` · `Vite` · `React Router v6` · `JavaScript` · `Lucide Icons` · `pdf-lib`
-
-• ✅ Built 14 fully functional tools: Word Counter, Password Generator, Age Calculator, QR Code Generator, Split Bill, EMI Calculator, Color Palette, Unit Converter, JSON Formatter, Meta Tag Generator, Invoice/GST, Image Compressor, PDF Merger, Resume Builder.
-• ✅ 100% client-side file processing — PDF merging & image compression without any server.
-• ✅ Responsive iLovePDF-inspired dashboard with sliding sidebar & sticky navigation bar.
-• ✅ Deployed on Vercel for instant global access.
+-  **Stack:** `React` · `Vite` · `React Router v6` · `JavaScript` · `Lucide Icons` · `pdf-lib`
+- ✅ Built 14 fully functional tools: Word Counter, Password Generator, Age Calculator, QR Code Generator, Split Bill, EMI Calculator, Color Palette, Unit Converter, JSON Formatter, Meta        Tag Generator, Invoice/GST, Image Compressor, PDF Merger, Resume Builder.
+- ✅ 100% client-side file processing — PDF merging & image compression without any server.
+- ✅ Responsive iLovePDF-inspired dashboard with sliding sidebar & sticky navigation bar.
+- ✅ Deployed on Vercel for instant global access.
 
 🔗 **Live:** [https://all-in-one-toolkit.vercel.app](https://all-in-one-toolkit.vercel.app)
 
+---
 
 ### 🤖 [https://sentiment-aware-customer-support-chatbot-eykiltcpzp4nuqnhvo8m5.streamlit.app/]
 > Sentiment-Aware Customer Support Chatbot
