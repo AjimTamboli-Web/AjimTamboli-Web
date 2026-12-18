@@ -15,10 +15,10 @@
 ## 🧑‍💻 About Me
 
 - 🎓 B.E. in Computer Science — Dr. Babasaheb Ambedkar Marathwada University (CGPA: 7.58)
-- 🏢 Java Full Stack Developer Trainee @ **Unique System Skills Pvt. Ltd., Pune**
+- 🏢 Java Full Stack Developer @ **TapboticAI Pvt. Ltd., Pune**
 - 🛠️ Building full-stack apps with **Spring Boot + React.js + MySQL**
 - 🔐 Hands-on with **JWT Auth**, **Microservices**, **Docker**, and **CI/CD**
-- 📬 Reach me: **Ajim.Tamboli.be@gmail.com**
+- 📬 Reach me: **ajim.tamboli.be@gmail.com**
 - 📍 Based in **Pune, Maharashtra**
 
 ---
